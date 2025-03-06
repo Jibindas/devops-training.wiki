@@ -27,3 +27,18 @@ sudo apt upgrade
 > > ansible --version
 
 
+# Option 2: Install Ansible using a Virtual Machine
+
+Alternatively, you can use a virtual machine running a Linux OS like Ubuntu or CentOS. You can use virtualization software such as VirtualBox, VMware, or Hyper-V.
+
+**Steps:**
+## 1. Create a Virtual Machine (VM):
+* Download and install a virtualization software such as VirtualBox or VMware.
+* Create a new virtual machine and install a Linux distribution like Ubuntu.
+
+## 2. Install Ansible on the Virtual Machine:
+* Once the VM is set up and running, follow the same steps for installing Ansible as you would on a native Linux system. For example:
+> sudo apt update<br />
+sudo apt install ansible 
+
+
