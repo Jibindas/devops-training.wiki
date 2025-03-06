@@ -4,7 +4,7 @@ To install Ansible on Windows, you generally have two main options: using ** Win
 ## 1. Enable WSL on Windows
 > Open PowerShell as Administrator and run:
 > > wsl --install
-If WSL is already enabled, you can skip this step.
+* If WSL is already enabled, you can skip this step.
 
 ## 2. Install a Linux distribution:
 > After enabling WSL, you can install a Linux distribution of your choice from the Microsoft Store (Ubuntu is commonly used).
@@ -12,14 +12,14 @@ If WSL is already enabled, you can skip this step.
 
 ## 3. Update your WSL distribution:
 > Open the WSL terminal and run the following commands to update your Linux distribution
-> > sudo apt update
-> > sudo apt upgrade
+> > sudo apt update <br />
+sudo apt upgrade
 
 ## 4. Install Ansible:
 
 > In the WSL terminal, run the following commands to install Ansible:
-> > sudo apt install software-properties-common
-> > sudo add-apt-repository --yes --update ppa:ansible/ansible
+> > sudo apt install software-properties-common<br />
+> > sudo add-apt-repository --yes --update ppa:ansible/ansible<br />
 > > sudo apt install ansible
 
 ## 5. Verify Installation:
